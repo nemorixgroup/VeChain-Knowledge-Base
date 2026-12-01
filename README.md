@@ -13,13 +13,13 @@ VeChainThor has features that set it apart from other EVM-compatible chains: a d
 | # | Module | Topics | Status |
 |---|---|---|---|
 | 01 | [Foundations](module-01-foundations/README.md) | VeChainThor, networks, dual-token model (VET/VTHO) | ✅ Done |
-| 02 | [Accounts and Keys](module-02-accounts-and-keys/README.md) | Keypairs, addresses, mnemonics, HD derivation, keystore | 🔄 In progress |
-| 03 | [Thor REST API](module-03-thor-rest-api/README.md) | Nodes, accounts, blocks, receipts, fee endpoints | ⏳ Pending |
-| 04 | [Transactions](module-04-transactions/README.md) | Transaction model, clauses, intrinsic gas, legacy and dynamic fee types | ⏳ Pending |
-| 05 | [Fee Delegation](module-05-fee-delegation/README.md) | VIP-191 designated gas payer, Multi-Party Payment | ⏳ Pending |
-| 06 | [Contracts and Tokens](module-06-contracts-and-tokens/README.md) | ABI, contract calls, ERC-20 tokens, events and logs | ⏳ Pending |
-| 07 | [VeBetterDAO](module-07-vebetterdao/README.md) | B3TR, VOT3, X-to-Earn apps, rewards distribution | ⏳ Pending |
-| 08 | [Certificates](module-08-certificates/README.md) | VIP-192 signed certificates and authentication | ⏳ Pending |
+| 02 | [Accounts and Keys](module-02-accounts-and-keys/README.md) | Keypairs, addresses, mnemonics, HD derivation, keystore | ✅ Done |
+| 03 | Thor REST API | Nodes, accounts, blocks, receipts, fee endpoints | 🔄 In progress |
+| 04 | Transactions | Transaction model, clauses, intrinsic gas, legacy and dynamic fee types | ⏳ Pending |
+| 05 | Fee Delegation | VIP-191 designated gas payer, Multi-Party Payment | ⏳ Pending |
+| 06 | Contracts and Tokens | ABI, contract calls, ERC-20 tokens, events and logs | ⏳ Pending |
+| 07 | VeBetterDAO | B3TR, VOT3, X-to-Earn apps, rewards distribution | ⏳ Pending |
+| 08 | Certificates | VIP-192 signed certificates and authentication | ⏳ Pending |
 
 ## SDK Technical Decisions
 
@@ -68,5 +68,5 @@ If this project is useful to you or your team, consider supporting its developme
 
 ---
 
-*Last updated*: **November 2026**  
+*Last updated*: **December 2026**  
 *Maintained by: [Miguel Fagundez](https://github.com/miguelfagundez) & [Nemorix Group, LLC](https://github.com/nemorixgroup)*
