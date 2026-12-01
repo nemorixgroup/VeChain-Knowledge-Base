@@ -56,8 +56,8 @@ docs-sdk/
 | [Keypair and Address](https://github.com/nemorixgroup/VeChain-Knowledge-Base/blob/main/docs-sdk/phase-1/keypair-and-address/README.md) | secp256k1 keys, address derivation, checksum | `0.0.4-dev` | ✅ Done |
 | [Signatures](https://github.com/nemorixgroup/VeChain-Knowledge-Base/blob/main/docs-sdk/phase-1/signatures/README.md) | Deterministic low-S signing, public key and address recovery | `0.0.5-dev` | ✅ Done |
 | [Mnemonic](https://github.com/nemorixgroup/VeChain-Knowledge-Base/blob/main/docs-sdk/phase-1/mnemonic/README.md) | BIP-39 generation, validation and seed derivation, verified wordlist | `0.0.6-dev` | ✅ Done |
-| HD Wallet | Derivation at `m/44'/818'/0'/0` | `0.0.7-dev` | 🔄 Next |
-| Keystore | Password-encrypted private keys | `0.0.8-dev` | ⏳ Pending |
+| [HD Wallet](https://github.com/nemorixgroup/VeChain-Knowledge-Base/blob/main/docs-sdk/phase-1/hd-wallet/README.md) | BIP-32 derivation at `m/44'/818'/0'/0`, watch-only nodes | `0.0.7-dev` | ✅ Done |
+| Keystore | Password-encrypted private keys | `0.0.8-dev` | 🔄 Next |
 | Phase 1 Closing Audit | Edge cases, error handling and docs review | `0.1.0-dev` | ⏳ Pending |
 
 ## Phase 2 - Thor REST Client
