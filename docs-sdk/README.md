@@ -62,14 +62,14 @@ docs-sdk/
 
 ## Phase 2 - Thor REST Client
 
-| Feature | Description | Status |
-|---------|-------------|--------|
-| HTTP Client | Base Thor client, error model, node status | 🔄 Next |
-| Accounts | VET and VTHO balances, code and storage | ⏳ Pending |
-| Blocks and Transactions | Blocks, transactions and receipts | ⏳ Pending |
-| Fees | `/fees/history` and `/fees/priority` | ⏳ Pending |
-| Simulation | Read-only clause execution | ⏳ Pending |
-| Phase 2 Closing Audit | Error handling review, test consolidation | ⏳ Pending |
+| Feature | Description | Version | Status |
+|---------|-------------|---------|--------|
+| [HTTP Client](https://github.com/nemorixgroup/VeChain-Knowledge-Base/blob/main/docs-sdk/phase-2/http-client/README.md) | `package:http` client, typed errors, timeout, `verifyNetwork` | `0.1.1-dev` | ✅ Done |
+| Accounts | VET and VTHO balances, code and storage | `0.1.x-dev` | 🔄 Next |
+| Blocks and Transactions | Blocks, transactions and receipts | `0.1.x-dev` | ⏳ Pending |
+| Fees | `/fees/history` and `/fees/priority` | `0.1.x-dev` | ⏳ Pending |
+| Simulation | Read-only clause execution | `0.1.x-dev` | ⏳ Pending |
+| Phase 2 Closing Audit | Error handling review, test consolidation | `0.1.x-dev` | ⏳ Pending |
 
 ## Phase 3 - Transactions
 
