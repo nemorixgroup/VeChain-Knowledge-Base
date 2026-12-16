@@ -65,8 +65,8 @@ docs-sdk/
 | Feature | Description | Version | Status |
 |---------|-------------|---------|--------|
 | [HTTP Client](https://github.com/nemorixgroup/VeChain-Knowledge-Base/blob/main/docs-sdk/phase-2/http-client/README.md) | `package:http` client, typed errors, timeout, `verifyNetwork` | `0.1.1-dev` | ✅ Done |
-| Accounts | VET and VTHO balances, code and storage | `0.1.x-dev` | 🔄 Next |
-| Blocks and Transactions | Blocks, transactions and receipts | `0.1.x-dev` | ⏳ Pending |
+| [Accounts](https://github.com/nemorixgroup/VeChain-Knowledge-Base/blob/main/docs-sdk/phase-2/accounts/README.md) | VET and VTHO balances, code, storage, `VeChainRevision`, `VeChainUnits` | `0.1.2-dev` | ✅ Done |
+| Blocks and Transactions | Blocks, transactions and receipts | `0.1.x-dev` | 🔄 Next |
 | Fees | `/fees/history` and `/fees/priority` | `0.1.x-dev` | ⏳ Pending |
 | Simulation | Read-only clause execution | `0.1.x-dev` | ⏳ Pending |
 | Phase 2 Closing Audit | Error handling review, test consolidation | `0.1.x-dev` | ⏳ Pending |
